@@ -406,6 +406,8 @@ def validate_antigravity_package(root: Path) -> None:
     )
     if any(phrase not in rule_text for phrase in required_phrases):
         raise VerificationError("Antigravity invocation rule is missing the manual-only contract")
+    if frontmatter(rule).get("trigger") != "always_on":
+        raise VerificationError("Antigravity invocation rule must declare trigger: always_on")
     print(f"OK Antigravity package ({len(generated_names)} skills + invocation rule)")
 
 

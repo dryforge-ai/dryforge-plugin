@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.3.9 (2026-11-29)
+
+- Moved to the dryforge-ai organization
+- Fixed the Antigravity invocation rule so current Antigravity applies it
+
 ## v1.3.8 (2026-10-17)
 
 - Updated the Codex package to the current plugin format; older Codex versions keep working
