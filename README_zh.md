@@ -381,6 +381,6 @@ Dryforge 只在你调用时运行，它留下的东西会一直起作用。
 
 <img src="https://dryforge.ai/logo-mark.svg" width="40" height="40" alt="Dryforge">
 
-<sub><a href="#top">back to top</a> · <a href="https://dryforge.ai">dryforge.ai</a> · <a href="https://discord.gg/bU7yjyH3wY">Discord</a> · © 2026 prekuter · Apache-2.0</sub>
+<sub><a href="#top">back to top</a> · <a href="https://dryforge.ai">dryforge.ai</a> · <a href="https://discord.gg/bU7yjyH3wY">Discord</a> · © 2026 Dryforge · Apache-2.0</sub>
 
 </div>

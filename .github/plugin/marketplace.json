@@ -1,6 +1,6 @@
 {
   "name": "dryforge",
-  "owner": { "name": "prekuter", "email": "prekuter@dryforge.ai" },
+  "owner": { "name": "Dryforge", "email": "contact@dryforge.ai", "url": "https://dryforge.ai" },
   "metadata": {
     "description": "Official marketplace for Dryforge."
   },
@@ -8,8 +8,8 @@
     {
       "name": "dryforge",
       "description": "Intent to implementation: ready, then go.",
-      "version": "1.3.9",
-      "author": { "name": "prekuter", "email": "prekuter@dryforge.ai" },
+      "version": "1.3.10",
+      "author": { "name": "Dryforge", "email": "contact@dryforge.ai", "url": "https://dryforge.ai" },
       "source": "./agent-plugin",
       "homepage": "https://github.com/dryforge-ai/dryforge-plugin",
       "repository": "https://github.com/dryforge-ai/dryforge-plugin",
