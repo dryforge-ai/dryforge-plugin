@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.11 (2026-11-29)
+
+- Maintenance release; no change to the plugin
+
 ## v1.3.10 (2026-11-29)
 
 - Prepared the Claude package for Anthropic's plugin directory
