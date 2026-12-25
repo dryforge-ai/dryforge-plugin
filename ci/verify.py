@@ -14,6 +14,8 @@ from pathlib import Path
 AGENT_PLUGIN_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
 ANTIGRAVITY_SCHEMA = "https://antigravity.google/schemas/v1/plugin.json"
 ANTIGRAVITY_FIELDS = {"$schema", "name", "description"}
+# Antigravity loads this much of a SKILL.md body and drops the rest.
+ANTIGRAVITY_LOADED_BYTES = 24_000
 VERSIONED_MANIFESTS = (
     Path("platform/claude/plugin.json"),
     Path("platform/codex/plugin.json"),
@@ -358,6 +360,24 @@ def validate_grok_package(root: Path) -> None:
     print(f"OK Grok package ({len(discovered)} skills)")
 
 
+def join_split_skill(name: str, files: dict[Path, bytes]) -> dict[Path, bytes]:
+    """Put a skill that build/split-skill.pl wrote as two files back together, and refuse a body that is not loaded whole."""
+    first, second = Path(name) / "SKILL.md", Path(name) / "references/skill-continued.md"
+    if first not in files:
+        return files
+    body = re.sub(rb"\A---\n.*?\n---\n", b"", files[first], count=1, flags=re.S)
+    if len(body) > ANTIGRAVITY_LOADED_BYTES:
+        raise VerificationError(f"Antigravity loads only the start of this skill: {name} ({len(body)} bytes)")
+    if second not in files:
+        return files
+    if b"references/skill-continued.md" not in body:
+        raise VerificationError(f"Antigravity skill does not name its second file: {name}")
+    marks = re.compile(rb"<!-- split -->\n.*?<!-- /split -->\n", re.S)
+    joined = {path: data for path, data in files.items() if path != second}
+    joined[first] = marks.sub(b"", files[first]) + marks.sub(b"", files[second])
+    return joined
+
+
 def validate_antigravity_package(root: Path) -> None:
     package = root / "antigravity"
     manifest = load_json(package / "plugin.json")
@@ -385,6 +405,8 @@ def validate_antigravity_package(root: Path) -> None:
         for path in generated_skills.rglob("*")
         if path.is_file() and path.name != ".DS_Store"
     }
+    for name in source_names:
+        generated_files = join_split_skill(name, generated_files)
     if not source_names or generated_names != source_names or generated_files != source_files:
         raise VerificationError("Antigravity skills do not match src/skills")
     for name in source_names:
