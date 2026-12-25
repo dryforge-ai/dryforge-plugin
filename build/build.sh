@@ -122,6 +122,9 @@ cp "$PLAT/agent-plugin/LICENSE" "$OUT/agent-plugin/"
 echo "=== build: antigravity ==="
 mkdir -p "$OUT/antigravity"
 cp -R "$SRC" "$OUT/antigravity/skills"
+for s in $SKILLS; do
+  perl "$ROOT/build/split-skill.pl" "$OUT/antigravity/skills/$s"
+done
 cp "$PLAT/antigravity/plugin.json" "$OUT/antigravity/plugin.json"
 cp "$PLAT/antigravity/LICENSE" "$OUT/antigravity/"
 cp -R "$PLAT/antigravity/rules" "$OUT/antigravity/rules"

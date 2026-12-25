@@ -3,21 +3,19 @@
 <div align="center">
 
 <p>
+<a href="https://account.dryforge.ai/download">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
-  <img alt="Dryforge: Intent to implementation: ready, then go." src="assets/readme/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/app-dark.png">
+  <img alt="The Dryforge app is out. Download" src="assets/readme/app-light.png" width="100%">
 </picture>
+</a>
 </p>
 
 <p>
-<a href="https://dryforge.ai">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/beta-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/beta-light.svg">
-  <img alt="Dryforge app beta is open! Mac, free. Apply for the beta." src="assets/readme/beta-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png">
+  <img alt="Dryforge Plugin. Intent to implementation: ready, then go." src="assets/readme/hero-light.png" width="100%">
 </picture>
-</a>
 </p>
 
 <p>

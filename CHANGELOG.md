@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.3.12 (2026-12-26)
+
+- Antigravity loads only the first 24,000 bytes of a skill: `ready` and `go` now come in two parts there, so nothing at their end is cut off
+- README: a new banner, and the app beta notice gives way to the app itself
+
 ## v1.3.11 (2026-11-29)
 
 - Maintenance release; no change to the plugin
