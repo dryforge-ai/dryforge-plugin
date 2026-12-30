@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30
+
+- README edit
+
 ## v1.3.12 (2026-12-26)
 
 - Antigravity loads only the first 24,000 bytes of a skill: `ready` and `go` now come in two parts there, so nothing at their end is cut off
