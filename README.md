@@ -8,7 +8,7 @@
   <a href="./README_ja.md">日本語</a>
 </p>
 
-<p><a href="https://dryforge.ai/en/product"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.png"><img alt="Intent to implementation: ready, then go. A unified workspace for humans and agents. See the app" src="assets/readme/banner-light.png" width="100%"></picture></a></p>
+<p><a href="https://dryforge.ai/en/product"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.png"><img alt="Dryforge app is out. See the product. Intent to implementation: ready, then go. A unified workspace for humans and agents" src="assets/readme/banner-light.png" width="100%"></picture></a></p>
 
 <p>
   <a href="https://discord.gg/bU7yjyH3wY"><img alt="Join the Dryforge Discord" src="https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=454FBF" height="22"></a>
